@@ -1,0 +1,4 @@
+ordering,answer,contains_12,provider
+Best chunk first,Employees receive exactly 12 casual leave days per calendar year.,True,offline extractive demonstration — not an LLM call
+Best chunk in middle,Employees receive exactly 12 casual leave days per calendar year.,True,offline extractive demonstration — not an LLM call
+Best chunk last,Employees receive exactly 12 casual leave days per calendar year.,True,offline extractive demonstration — not an LLM call

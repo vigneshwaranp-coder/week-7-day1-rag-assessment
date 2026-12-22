@@ -1,0 +1,15 @@
+question,answer,top_score,llm_called,reason,sources
+How many casual leave days are provided each year?,"Company Leave Policy
+Casual Leave
+Employees receive 12 casual leave days per calendar year.",0.7134982026069184,False,context_retrieved,"business_travel_policy.pdf, company_leave_policy.pdf, employee_expense_guide.docx, remote_work_policy.txt"
+How many sick leave days does the policy provide?,"Sick Leave
+Employees receive 10 sick leave days per calendar year.",0.7515715724248919,False,context_retrieved,"business_travel_policy.pdf, company_leave_policy.pdf, employee_expense_guide.docx, remote_work_policy.txt"
+How many annual leave days are provided?,"Up to 5 unused annual leave days may be carried
+forward, subject to the manager's approval.",0.6641217245634133,False,context_retrieved,"business_travel_policy.pdf, company_leave_policy.pdf, employee_expense_guide.docx"
+What is the daily meal allowance during approved travel?,Meals during approved travel are reimbursed up to a daily allowance of 1200 rupees.,0.4783886253083036,False,context_retrieved,"business_travel_policy.pdf, company_leave_policy.pdf, employee_expense_guide.docx"
+How many days are allowed to submit an expense claim?,Employees must submit expense claims and itemised receipts within 15 calendar days after completing the business trip or incurring the expense.,0.6092273542121083,False,context_retrieved,"company_leave_policy.pdf, employee_expense_guide.docx"
+How many days per week may an eligible employee work remotely?,Eligible employees may work remotely up to 2 days per week with team-lead approval.,0.7287179585876493,False,context_retrieved,"business_travel_policy.pdf, company_leave_policy.pdf, employee_expense_guide.docx, remote_work_policy.txt"
+Who won the 2022 FIFA World Cup?,I don't have information on that,0.07999431327739623,False,score_below_threshold,"employee_expense_guide.docx, information_security_policy.docx, remote_work_policy.txt"
+What is the capital city of Japan?,I don't have information on that,0.038342838361730316,False,score_below_threshold,"business_travel_policy.pdf, company_leave_policy.pdf, information_security_policy.docx, remote_work_policy.txt"
+How many moons does Jupiter have?,I don't have information on that,0.06077498702505268,False,score_below_threshold,"business_travel_policy.pdf, company_leave_policy.pdf, employee_expense_guide.docx, information_security_policy.docx"
+What is the boiling point of mercury?,I don't have information on that,0.004818615512184779,False,score_below_threshold,"company_leave_policy.pdf, information_security_policy.docx"

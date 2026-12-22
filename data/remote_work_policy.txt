@@ -1,0 +1,12 @@
+Remote Work Policy
+
+Remote Work
+
+Eligible employees may work remotely up to 2 days per week with team-lead approval. Team coverage and customer commitments take priority.
+Remote work requests should be recorded in the scheduling system by the previous working day. Employees must remain reachable during their agreed working hours.
+Employees must connect through the company VPN and use multi-factor authentication when accessing company systems remotely.
+Company devices must be locked when unattended. Confidential company documents must not be stored on personal devices or shared through personal email.
+
+Equipment
+
+Company-issued laptops and accessories remain company property. Lost devices must be reported to IT immediately.

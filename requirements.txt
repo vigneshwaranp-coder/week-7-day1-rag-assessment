@@ -1,0 +1,11 @@
+pymupdf
+python-docx
+reportlab
+sentence-transformers
+qdrant-client
+tiktoken
+openai
+pandas
+numpy
+scikit-learn
+pytest

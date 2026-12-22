@@ -1,0 +1,6 @@
+question,answer_without_context,assessment_without_context,answer_with_context,assessment_with_context
+How many casual leave days does an employee receive each year?,Not run: set OPENAI_API_KEY to ask an actual LLM without private context.,Not run — API key missing,Not run: set OPENAI_API_KEY to ask an actual LLM with policy context.,Not run — API key missing
+How many consecutive casual leave days can an employee take?,Not run: set OPENAI_API_KEY to ask an actual LLM without private context.,Not run — API key missing,Not run: set OPENAI_API_KEY to ask an actual LLM with policy context.,Not run — API key missing
+How early should a casual leave request normally be submitted?,Not run: set OPENAI_API_KEY to ask an actual LLM without private context.,Not run — API key missing,Not run: set OPENAI_API_KEY to ask an actual LLM with policy context.,Not run — API key missing
+Can unused casual leave be carried forward?,Not run: set OPENAI_API_KEY to ask an actual LLM without private context.,Not run — API key missing,Not run: set OPENAI_API_KEY to ask an actual LLM with policy context.,Not run — API key missing
+How many sick leave days are provided per year?,Not run: set OPENAI_API_KEY to ask an actual LLM without private context.,Not run — API key missing,Not run: set OPENAI_API_KEY to ask an actual LLM with policy context.,Not run — API key missing
